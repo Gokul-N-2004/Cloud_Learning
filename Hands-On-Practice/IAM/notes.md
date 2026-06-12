@@ -1,8 +1,8 @@
 # AWS IAM Hands-On Practice
 
-## Objective
+### Objective
 
-Learn AWS IAM Users, Roles and Policies.
+Learned AWS IAM Users, Roles and Policies.
 
 ---
 
